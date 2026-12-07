@@ -2,7 +2,7 @@
 
 Projeto de livraria desenvolvido em Python com Django.
 
-[Acesse o projeto da Livraria](https://seu-link-da-livraria.com)
+[Acesse o repositório da Livraria](https://github.com/jpmenezesdev/Livraria)
 
 🚀 Tecnologias utilizadas:
 * Python
