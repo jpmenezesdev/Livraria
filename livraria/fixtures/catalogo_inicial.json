@@ -1,0 +1,1622 @@
+[
+{
+  "model": "livraria.livro",
+  "pk": 1,
+  "fields": {
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "isbn": null,
+    "descricao": "Romance sobre memória, ciúme e as lembranças de Bentinho.",
+    "ano_publicacao": 1899,
+    "preco": "34.90",
+    "estoque": 8,
+    "criado_em": "2026-12-07T13:24:55.672Z",
+    "atualizado_em": "2026-12-07T13:24:55.672Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 2,
+  "fields": {
+    "titulo": "O Pequeno Príncipe",
+    "autor": "Antoine de Saint-Exupéry",
+    "isbn": null,
+    "descricao": "Uma fábula sobre amizade, afeto e o olhar curioso de uma criança.",
+    "ano_publicacao": 1943,
+    "preco": "29.90",
+    "estoque": 12,
+    "criado_em": "2026-12-07T13:25:05.927Z",
+    "atualizado_em": "2026-12-07T13:25:05.927Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 3,
+  "fields": {
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "isbn": null,
+    "descricao": "Romance distópico sobre vigilância, poder e liberdade individual.",
+    "ano_publicacao": 1949,
+    "preco": "42.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:25:15.318Z",
+    "atualizado_em": "2026-12-07T13:25:15.318Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 4,
+  "fields": {
+    "titulo": "A Hora da Estrela",
+    "autor": "Clarice Lispector",
+    "isbn": null,
+    "descricao": "A história comovente de Macabéa, uma jovem nordestina no Rio de Janeiro.",
+    "ano_publicacao": 1978,
+    "preco": "38.00",
+    "estoque": 1,
+    "criado_em": "2026-12-07T13:38:28.511Z",
+    "atualizado_em": "2026-12-07T13:38:28.511Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 5,
+  "fields": {
+    "titulo": "O Hobbit",
+    "autor": "J.R.R. Tolkien",
+    "isbn": null,
+    "descricao": "A aventura de Bilbo Bolseiro para recuperar um tesouro guardado por um dragão.",
+    "ano_publicacao": 1988,
+    "preco": "39.90",
+    "estoque": 3,
+    "criado_em": "2026-12-07T13:41:46.411Z",
+    "atualizado_em": "2026-12-07T13:41:46.411Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 6,
+  "fields": {
+    "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+    "autor": "J.R.R. Tolkien",
+    "isbn": null,
+    "descricao": "Um grupo de heróis parte em uma jornada perigosa para destruir um anel maligno.",
+    "ano_publicacao": 1954,
+    "preco": "64.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 7,
+  "fields": {
+    "titulo": "Cem Anos de Solidão",
+    "autor": "Gabriel García Márquez",
+    "isbn": null,
+    "descricao": "A saga mágica e trágica de sete gerações da família Buendía na cidade de Macondo.",
+    "ano_publicacao": 1967,
+    "preco": "59.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 8,
+  "fields": {
+    "titulo": "Crime e Castigo",
+    "autor": "Fiódor Dostoiévski",
+    "isbn": null,
+    "descricao": "O tormento psicológico de um jovem estudante após cometer um assassinato em São Petersburgo.",
+    "ano_publicacao": 1866,
+    "preco": "68.00",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 9,
+  "fields": {
+    "titulo": "Orgulho e Preconceito",
+    "autor": "Jane Austen",
+    "isbn": null,
+    "descricao": "Os desencontros amorosos e as diferenças sociais entre Elizabeth Bennet e o Sr. Darcy.",
+    "ano_publicacao": 1813,
+    "preco": "39.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 10,
+  "fields": {
+    "titulo": "O Grande Gatsby",
+    "autor": "F. Scott Fitzgerald",
+    "isbn": null,
+    "descricao": "A obsessão de um misterioso milionário por um amor do passado na era do jazz.",
+    "ano_publicacao": 1925,
+    "preco": "34.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 11,
+  "fields": {
+    "titulo": "O Apanhador no Campo de Centeio",
+    "autor": "J.D. Salinger",
+    "isbn": null,
+    "descricao": "Os dias de rebeldia e angústia de um adolescente vagando por Nova York.",
+    "ano_publicacao": 1951,
+    "preco": "44.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 12,
+  "fields": {
+    "titulo": "Admirável Mundo Novo",
+    "autor": "Aldous Huxley",
+    "isbn": null,
+    "descricao": "Uma sociedade futurista controlada pelo condicionamento psicológico e pelo prazer artificial.",
+    "ano_publicacao": 1932,
+    "preco": "45.00",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 13,
+  "fields": {
+    "titulo": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "isbn": null,
+    "descricao": "Um futuro distópico onde os livros são proibidos e queimados pelos bombeiros.",
+    "ano_publicacao": 1953,
+    "preco": "41.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 14,
+  "fields": {
+    "titulo": "A Revolução dos Bichos",
+    "autor": "George Orwell",
+    "isbn": null,
+    "descricao": "Uma fábula satírica sobre animais de uma fazenda que se rebelam contra os humanos.",
+    "ano_publicacao": 1945,
+    "preco": "29.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 15,
+  "fields": {
+    "titulo": "O Morro dos Ventos Uivantes",
+    "autor": "Emily Brontë",
+    "isbn": null,
+    "descricao": "Uma história intensa de paixão destrutiva e vingança nas charnecas inglesas.",
+    "ano_publicacao": 1847,
+    "preco": "37.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 16,
+  "fields": {
+    "titulo": "Jane Eyre",
+    "autor": "Charlotte Brontë",
+    "isbn": null,
+    "descricao": "A trajetória de uma governanta órfã que luta por independência e amor.",
+    "ano_publicacao": 1847,
+    "preco": "42.00",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 17,
+  "fields": {
+    "titulo": "Moby Dick",
+    "autor": "Herman Melville",
+    "isbn": null,
+    "descricao": "A caçada obsessiva do capitão Ahab por uma gigantesca baleia branca.",
+    "ano_publicacao": 1851,
+    "preco": "69.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 18,
+  "fields": {
+    "titulo": "Drácula",
+    "autor": "Bram Stoker",
+    "isbn": null,
+    "descricao": "O terror gótico da chegada de um vampiro ancestral da Transilvânia à Inglaterra.",
+    "ano_publicacao": 1897,
+    "preco": "46.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 19,
+  "fields": {
+    "titulo": "Frankenstein",
+    "autor": "Mary Shelley",
+    "isbn": null,
+    "descricao": "Um jovem cientista dá vida a uma criatura grotesca e enfrenta as consequências de seu ato.",
+    "ano_publicacao": 1818,
+    "preco": "35.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 20,
+  "fields": {
+    "titulo": "O Retrato de Dorian Gray",
+    "autor": "Oscar Wilde",
+    "isbn": null,
+    "descricao": "Um jovem mantém sua beleza eterna enquanto um quadro seu envelhece e reflete seus pecados.",
+    "ano_publicacao": 1890,
+    "preco": "33.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 21,
+  "fields": {
+    "titulo": "A Metamorfose",
+    "autor": "Franz Kafka",
+    "isbn": null,
+    "descricao": "Um caixeiro-viajante acorda transformado em um inseto monstruoso e lida com a rejeição da família.",
+    "ano_publicacao": 1915,
+    "preco": "27.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 22,
+  "fields": {
+    "titulo": "O Processo",
+    "autor": "Franz Kafka",
+    "isbn": null,
+    "descricao": "Um homem é preso e julgado por uma justiça absurda sem jamais saber qual crime cometeu.",
+    "ano_publicacao": 1925,
+    "preco": "38.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 23,
+  "fields": {
+    "titulo": "O Estrangeiro",
+    "autor": "Albert Camus",
+    "isbn": null,
+    "descricao": "A indiferença de um homem diante da morte da mãe e de um crime cometido sob o sol escaldante.",
+    "ano_publicacao": 1942,
+    "preco": "36.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 24,
+  "fields": {
+    "titulo": "A Peste",
+    "autor": "Albert Camus",
+    "isbn": null,
+    "descricao": "A luta pela sobrevivência e a solidariedade em uma cidade isolada por uma epidemia.",
+    "ano_publicacao": 1947,
+    "preco": "44.00",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 25,
+  "fields": {
+    "titulo": "O Nome da Rosa",
+    "autor": "Umberto Eco",
+    "isbn": null,
+    "descricao": "Um frade franciscano investiga uma série de assassinatos misteriosos em uma abadia medieval.",
+    "ano_publicacao": 1980,
+    "preco": "62.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 26,
+  "fields": {
+    "titulo": "Ensaio Sobre a Cegueira",
+    "autor": "José Saramago",
+    "isbn": null,
+    "descricao": "Uma epidemia de cegueira branca atinge uma cidade e revela o lado mais sombrio da humanidade.",
+    "ano_publicacao": 1995,
+    "preco": "52.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 27,
+  "fields": {
+    "titulo": "Memorial do Convento",
+    "autor": "José Saramago",
+    "isbn": null,
+    "descricao": "Uma história de amor e fantasia durante a construção de um grandioso convento em Portugal.",
+    "ano_publicacao": 1982,
+    "preco": "49.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 28,
+  "fields": {
+    "titulo": "Capitães da Areia",
+    "autor": "Jorge Amado",
+    "isbn": null,
+    "descricao": "O cotidiano e as aventuras de um grupo de meninos de rua em Salvador.",
+    "ano_publicacao": 1937,
+    "preco": "43.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 29,
+  "fields": {
+    "titulo": "Gabriela, Cravo e Canela",
+    "autor": "Jorge Amado",
+    "isbn": null,
+    "descricao": "O romance entre um comerciante sírio e uma retirante sertaneja na Bahia dos anos 1920.",
+    "ano_publicacao": 1958,
+    "preco": "47.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 30,
+  "fields": {
+    "titulo": "Memórias Póstumas de Brás Cubas",
+    "autor": "Machado de Assis",
+    "isbn": null,
+    "descricao": "Um defunto autor narra com ironia e pessimismo suas memórias e fracassos em vida.",
+    "ano_publicacao": 1881,
+    "preco": "32.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 31,
+  "fields": {
+    "titulo": "Quincas Borba",
+    "autor": "Machado de Assis",
+    "isbn": null,
+    "descricao": "Um professor ingênuo herda uma fortuna e uma filosofia excêntrica de um amigo.",
+    "ano_publicacao": 1891,
+    "preco": "31.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 32,
+  "fields": {
+    "titulo": "Grande Sertão: Veredas",
+    "autor": "João Guimarães Rosa",
+    "isbn": null,
+    "descricao": "As memórias de um ex-jagunço sobre batalhas no sertão, o bem, o mal e um amor proibido.",
+    "ano_publicacao": 1956,
+    "preco": "74.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 33,
+  "fields": {
+    "titulo": "O Cortiço",
+    "autor": "Aluísio Azevedo",
+    "isbn": null,
+    "descricao": "Um retrato naturalista da vida agitada e das tensões sociais em uma habitação coletiva no Rio.",
+    "ano_publicacao": 1890,
+    "preco": "28.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.918Z",
+    "atualizado_em": "2026-12-07T13:52:25.919Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 34,
+  "fields": {
+    "titulo": "Iracema",
+    "autor": "José de Alencar",
+    "isbn": null,
+    "descricao": "O romance poético entre uma índia tabajara e um colonizador português no Ceará.",
+    "ano_publicacao": 1865,
+    "preco": "24.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 35,
+  "fields": {
+    "titulo": "Macunaíma",
+    "autor": "Mário de Andrade",
+    "isbn": null,
+    "descricao": "As aventuras fantásticas e irreverentes de um herói sem nenhum caráter pelo Brasil.",
+    "ano_publicacao": 1928,
+    "preco": "33.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 36,
+  "fields": {
+    "titulo": "Triste Fim de Policarpo Quaresma",
+    "autor": "Lima Barreto",
+    "isbn": null,
+    "descricao": "A trajetória trágica de um nacionalista ingênuo que tenta reformar o Brasil.",
+    "ano_publicacao": 1915,
+    "preco": "29.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 37,
+  "fields": {
+    "titulo": "Quarto de Despejo",
+    "autor": "Carolina Maria de Jesus",
+    "isbn": null,
+    "descricao": "O diário real e comovente de uma catadora de papel lutando contra a fome em São Paulo.",
+    "ano_publicacao": 1960,
+    "preco": "39.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 38,
+  "fields": {
+    "titulo": "Torto Arado",
+    "autor": "Itamar Vieira Junior",
+    "isbn": null,
+    "descricao": "A história de duas irmãs ligadas por um acidente na infância no sertão da Chapada Diamantina.",
+    "ano_publicacao": 2019,
+    "preco": "54.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 39,
+  "fields": {
+    "titulo": "A Sombra do Vento",
+    "autor": "Carlos Ruiz Zafón",
+    "isbn": null,
+    "descricao": "Um garoto descobre um livro amaldiçoado em um cemitério de obras esquecidas em Barcelona.",
+    "ano_publicacao": 2001,
+    "preco": "56.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 40,
+  "fields": {
+    "titulo": "O Caçador de Pipas",
+    "autor": "Khaled Hosseini",
+    "isbn": null,
+    "descricao": "Uma história sobre amizade, traição e redenção ambientada no Afeganistão.",
+    "ano_publicacao": 2003,
+    "preco": "48.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 41,
+  "fields": {
+    "titulo": "A Cidade do Sol",
+    "autor": "Khaled Hosseini",
+    "isbn": null,
+    "descricao": "O destino cruzado de duas mulheres afegãs unidas pela guerra e pela esperança.",
+    "ano_publicacao": 2007,
+    "preco": "49.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 42,
+  "fields": {
+    "titulo": "A Menina que Roubava Livros",
+    "autor": "Markus Zusak",
+    "isbn": null,
+    "descricao": "A vida de uma garota na Alemanha nazista que encontra consolo na leitura, narrada pela Morte.",
+    "ano_publicacao": 2005,
+    "preco": "53.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 43,
+  "fields": {
+    "titulo": "O Código Da Vinci",
+    "autor": "Dan Brown",
+    "isbn": null,
+    "descricao": "Um simbologista investiga um assassinato no Museu do Louvre e descobre um segredo milenar.",
+    "ano_publicacao": 2003,
+    "preco": "47.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 44,
+  "fields": {
+    "titulo": "Anjos e Demônios",
+    "autor": "Dan Brown",
+    "isbn": null,
+    "descricao": "Uma corrida contra o tempo no Vaticano para impedir a destruição da Igreja por uma sociedade secreta.",
+    "ano_publicacao": 2000,
+    "preco": "46.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 45,
+  "fields": {
+    "titulo": "O Iluminado",
+    "autor": "Stephen King",
+    "isbn": null,
+    "descricao": "Um escritor aceita ser zelador de um hotel isolado no inverno e sucumbe a forças sobrenaturais.",
+    "ano_publicacao": 1977,
+    "preco": "58.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 46,
+  "fields": {
+    "titulo": "It: A Coisa",
+    "autor": "Stephen King",
+    "isbn": null,
+    "descricao": "Um grupo de amigos enfrenta uma entidade maligna que assume a forma de um palhaço.",
+    "ano_publicacao": 1986,
+    "preco": "89.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 47,
+  "fields": {
+    "titulo": "Misery: Louca Obsessão",
+    "autor": "Stephen King",
+    "isbn": null,
+    "descricao": "Um escritor famoso sofre um acidente e é resgatado por sua fã número um, que o mantém refém.",
+    "ano_publicacao": 1987,
+    "preco": "51.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 48,
+  "fields": {
+    "titulo": "O Guia do Mochileiro das Galáxias",
+    "autor": "Douglas Adams",
+    "isbn": null,
+    "descricao": "As aventuras cômicas de um humano pelo espaço logo após a Terra ser demolida.",
+    "ano_publicacao": 1979,
+    "preco": "36.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 49,
+  "fields": {
+    "titulo": "Fundação",
+    "autor": "Isaac Asimov",
+    "isbn": null,
+    "descricao": "Um matemático prevê a queda de um império galáctico e cria um plano para preservar o conhecimento.",
+    "ano_publicacao": 1951,
+    "preco": "49.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 50,
+  "fields": {
+    "titulo": "Eu, Robô",
+    "autor": "Isaac Asimov",
+    "isbn": null,
+    "descricao": "Contos interligados que exploram a evolução das máquinas e as Três Leis da Robótica.",
+    "ano_publicacao": 1950,
+    "preco": "42.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 51,
+  "fields": {
+    "titulo": "Neuromancer",
+    "autor": "William Gibson",
+    "isbn": null,
+    "descricao": "Um hacker decadente é contratado para realizar um último grande roubo no ciberespaço.",
+    "ano_publicacao": 1984,
+    "preco": "47.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 52,
+  "fields": {
+    "titulo": "O Conto da Aia",
+    "autor": "Margaret Atwood",
+    "isbn": null,
+    "descricao": "Em uma teocracia totalitária, mulheres férteis são obrigadas a gerar filhos para a elite.",
+    "ano_publicacao": 1985,
+    "preco": "48.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 53,
+  "fields": {
+    "titulo": "Laranja Mecânica",
+    "autor": "Anthony Burgess",
+    "isbn": null,
+    "descricao": "Um jovem líder de gangue violenta passa por um experimento estatal de condicionamento comportamental.",
+    "ano_publicacao": 1962,
+    "preco": "41.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 54,
+  "fields": {
+    "titulo": "O Sol é Para Todos",
+    "autor": "Harper Lee",
+    "isbn": null,
+    "descricao": "Um advogado defende um homem negro acusado injustamente no sul dos Estados Unidos.",
+    "ano_publicacao": 1960,
+    "preco": "49.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 55,
+  "fields": {
+    "titulo": "As Vinhas da Ira",
+    "autor": "John Steinbeck",
+    "isbn": null,
+    "descricao": "A migração desesperada de uma família de agricultores rumo à Califórnia durante a Grande Depressão.",
+    "ano_publicacao": 1939,
+    "preco": "57.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 56,
+  "fields": {
+    "titulo": "Ratos e Homens",
+    "autor": "John Steinbeck",
+    "isbn": null,
+    "descricao": "A amizade entre dois trabalhadores rurais que sonham em ter um pedaço de terra próprio.",
+    "ano_publicacao": 1937,
+    "preco": "31.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 57,
+  "fields": {
+    "titulo": "O Velho e o Mar",
+    "autor": "Ernest Hemingway",
+    "isbn": null,
+    "descricao": "A batalha solitária de um pescador cubano contra um peixe gigante em alto-mar.",
+    "ano_publicacao": 1952,
+    "preco": "34.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 58,
+  "fields": {
+    "titulo": "Por Quem os Sinos Dobram",
+    "autor": "Ernest Hemingway",
+    "isbn": null,
+    "descricao": "Um voluntário americano luta ao lado dos guerrilheiros na Guerra Civil Espanhola.",
+    "ano_publicacao": 1940,
+    "preco": "54.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 59,
+  "fields": {
+    "titulo": "Os Miseráveis",
+    "autor": "Victor Hugo",
+    "isbn": null,
+    "descricao": "A jornada de redenção de um ex-condenado na França do século XIX em meio a revoluções.",
+    "ano_publicacao": 1862,
+    "preco": "84.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 60,
+  "fields": {
+    "titulo": "O Conde de Monte Cristo",
+    "autor": "Alexandre Dumas",
+    "isbn": null,
+    "descricao": "Um homem traído e preso injustamente escapa e planeja uma vingança meticulosa.",
+    "ano_publicacao": 1844,
+    "preco": "79.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 61,
+  "fields": {
+    "titulo": "Os Três Mosqueteiros",
+    "autor": "Alexandre Dumas",
+    "isbn": null,
+    "descricao": "Um jovem espadachim se une a três guardas do rei para defender a honra da França.",
+    "ano_publicacao": 1844,
+    "preco": "55.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 62,
+  "fields": {
+    "titulo": "Madame Bovary",
+    "autor": "Gustave Flaubert",
+    "isbn": null,
+    "descricao": "A insatisfação de uma mulher provinciana que busca fugir do tédio através de romances e luxo.",
+    "ano_publicacao": 1857,
+    "preco": "39.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 63,
+  "fields": {
+    "titulo": "Guerra e Paz",
+    "autor": "Liev Tolstói",
+    "isbn": null,
+    "descricao": "O destino de cinco famílias aristocráticas russas durante a invasão de Napoleão.",
+    "ano_publicacao": 1869,
+    "preco": "94.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 64,
+  "fields": {
+    "titulo": "Anna Kariênina",
+    "autor": "Liev Tolstói",
+    "isbn": null,
+    "descricao": "Um romance trágico sobre paixão, adultério e hipocrisia na alta sociedade russa.",
+    "ano_publicacao": 1877,
+    "preco": "67.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 65,
+  "fields": {
+    "titulo": "Os Irmãos Karamázov",
+    "autor": "Fiódor Dostoiévski",
+    "isbn": null,
+    "descricao": "Um drama filosófico e familiar envolvendo fé, dúvida e o assassinato de um pai tirânico.",
+    "ano_publicacao": 1880,
+    "preco": "76.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 66,
+  "fields": {
+    "titulo": "A Divina Comédia",
+    "autor": "Dante Alighieri",
+    "isbn": null,
+    "descricao": "Uma jornada épica pelo Inferno, Purgatório e Paraíso em busca da salvação.",
+    "ano_publicacao": 1320,
+    "preco": "64.00",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 67,
+  "fields": {
+    "titulo": "Dom Quixote",
+    "autor": "Miguel de Cervantes",
+    "isbn": null,
+    "descricao": "As desventuras de um fidalgo que enlouquece lendo romances de cavalaria e sai pelo mundo como cavaleiro.",
+    "ano_publicacao": 1605,
+    "preco": "72.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 68,
+  "fields": {
+    "titulo": "A Odisseia",
+    "autor": "Homero",
+    "isbn": null,
+    "descricao": "A longa viagem de retorno do herói Ulisses para casa após a Guerra de Troia.",
+    "ano_publicacao": -800,
+    "preco": "45.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 69,
+  "fields": {
+    "titulo": "A Ilíada",
+    "autor": "Homero",
+    "isbn": null,
+    "descricao": "Os eventos dramáticos e a fúria de Aquiles durante o cerco à cidade de Troia.",
+    "ano_publicacao": -750,
+    "preco": "46.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 70,
+  "fields": {
+    "titulo": "Hamlet",
+    "autor": "William Shakespeare",
+    "isbn": null,
+    "descricao": "O príncipe da Dinamarca busca vingar o assassinato de seu pai cometido pelo próprio tio.",
+    "ano_publicacao": 1603,
+    "preco": "29.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 71,
+  "fields": {
+    "titulo": "Romeu e Julieta",
+    "autor": "William Shakespeare",
+    "isbn": null,
+    "descricao": "A tragédia de dois jovens apaixonados pertencentes a famílias rivais em Verona.",
+    "ano_publicacao": 1597,
+    "preco": "27.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 72,
+  "fields": {
+    "titulo": "Macbeth",
+    "autor": "William Shakespeare",
+    "isbn": null,
+    "descricao": "A ambição desmedida de um general escocês que mata o rei para usurpar o trono.",
+    "ano_publicacao": 1606,
+    "preco": "28.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 73,
+  "fields": {
+    "titulo": "O Nome do Vento",
+    "autor": "Patrick Rothfuss",
+    "isbn": null,
+    "descricao": "A história de vida de um lendário mago e músico narrada por ele mesmo em uma hospedaria.",
+    "ano_publicacao": 2007,
+    "preco": "64.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 74,
+  "fields": {
+    "titulo": "A Guerra dos Tronos",
+    "autor": "George R.R. Martin",
+    "isbn": null,
+    "descricao": "Famílias nobres disputam o controle de um reino enquanto uma ameaça antiga desperta ao norte.",
+    "ano_publicacao": 1996,
+    "preco": "69.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 75,
+  "fields": {
+    "titulo": "O Feiticeiro de Terramar",
+    "autor": "Ursula K. Le Guin",
+    "isbn": null,
+    "descricao": "Um jovem mago arrogante liberta uma sombra mortal e precisa atravessar o mundo para detê-la.",
+    "ano_publicacao": 1968,
+    "preco": "41.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 76,
+  "fields": {
+    "titulo": "A Mão Esquerda da Escuridão",
+    "autor": "Ursula K. Le Guin",
+    "isbn": null,
+    "descricao": "Um enviado humano tenta convencer um planeta gelado e sem gênero fixo a se unir a uma federação.",
+    "ano_publicacao": 1969,
+    "preco": "44.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 77,
+  "fields": {
+    "titulo": "Deuses Americanos",
+    "autor": "Neil Gaiman",
+    "isbn": null,
+    "descricao": "Antigos deuses mitológicos enfrentam as novas divindades da tecnologia e da mídia nos Estados Unidos.",
+    "ano_publicacao": 2001,
+    "preco": "59.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 78,
+  "fields": {
+    "titulo": "Coraline",
+    "autor": "Neil Gaiman",
+    "isbn": null,
+    "descricao": "Uma garota descobre uma porta secreta para uma versão aparentemente perfeita, mas sinistra, de sua casa.",
+    "ano_publicacao": 2002,
+    "preco": "37.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 79,
+  "fields": {
+    "titulo": "O Oceano no Fim do Caminho",
+    "autor": "Neil Gaiman",
+    "isbn": null,
+    "descricao": "Um homem retorna à sua cidade natal e relembra eventos mágicos e sombrios de sua infância.",
+    "ano_publicacao": 2013,
+    "preco": "38.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 80,
+  "fields": {
+    "titulo": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+    "autor": "C.S. Lewis",
+    "isbn": null,
+    "descricao": "Quatro irmãos entram em um mundo mágico congelado e ajudam um leão a libertá-lo.",
+    "ano_publicacao": 1950,
+    "preco": "34.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 81,
+  "fields": {
+    "titulo": "Percy Jackson e o Ladrão de Raios",
+    "autor": "Rick Riordan",
+    "isbn": null,
+    "descricao": "Um garoto descobre ser filho de Poseidon e precisa recuperar o raio mestre de Zeus.",
+    "ano_publicacao": 2005,
+    "preco": "42.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 82,
+  "fields": {
+    "titulo": "Jogos Vorazes",
+    "autor": "Suzanne Collins",
+    "isbn": null,
+    "descricao": "Jovens são obrigados a lutar até a morte em um reality show televisivo num futuro distópico.",
+    "ano_publicacao": 2008,
+    "preco": "44.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 83,
+  "fields": {
+    "titulo": "A Culpa é das Estrelas",
+    "autor": "John Green",
+    "isbn": null,
+    "descricao": "Dois adolescentes com câncer se apaixonam e vivem um romance intenso e bem-humorado.",
+    "ano_publicacao": 2012,
+    "preco": "39.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 84,
+  "fields": {
+    "titulo": "O Silêncio dos Inocentes",
+    "autor": "Thomas Harris",
+    "isbn": null,
+    "descricao": "Uma jovem agente do FBI busca a ajuda de um psiquiatra canibal para capturar outro serial killer.",
+    "ano_publicacao": 1988,
+    "preco": "49.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 85,
+  "fields": {
+    "titulo": "Garota Exemplar",
+    "autor": "Gillian Flynn",
+    "isbn": null,
+    "descricao": "O desaparecimento repentino de uma mulher transforma seu marido no principal suspeito do crime.",
+    "ano_publicacao": 2012,
+    "preco": "47.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 86,
+  "fields": {
+    "titulo": "Os Homens que Não Amavam as Mulheres",
+    "autor": "Stieg Larsson",
+    "isbn": null,
+    "descricao": "Um jornalista e uma hacker investigam o desaparecimento de uma herdeira ocorrido há décadas.",
+    "ano_publicacao": 2005,
+    "preco": "54.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 87,
+  "fields": {
+    "titulo": "E Não Sobrou Nenhum",
+    "autor": "Agatha Christie",
+    "isbn": null,
+    "descricao": "Dez estranhos são convidados para uma ilha isolada e começam a ser assassinados um a um.",
+    "ano_publicacao": 1939,
+    "preco": "42.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 88,
+  "fields": {
+    "titulo": "O Assassinato de Roger Ackroyd",
+    "autor": "Agatha Christie",
+    "isbn": null,
+    "descricao": "Hercule Poirot sai da aposentadoria para desvendar a morte de um viúvo rico em uma vila inglesa.",
+    "ano_publicacao": 1926,
+    "preco": "39.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 89,
+  "fields": {
+    "titulo": "Um Estudo em Vermelho",
+    "autor": "Arthur Conan Doyle",
+    "isbn": null,
+    "descricao": "O primeiro encontro entre Sherlock Holmes e o Dr. Watson durante uma investigação em Londres.",
+    "ano_publicacao": 1887,
+    "preco": "29.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 90,
+  "fields": {
+    "titulo": "O Cão dos Baskervilles",
+    "autor": "Arthur Conan Doyle",
+    "isbn": null,
+    "descricao": "Sherlock Holmes investiga uma antiga maldição familiar ligada a uma fera monstruosa.",
+    "ano_publicacao": 1902,
+    "preco": "31.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 91,
+  "fields": {
+    "titulo": "O Chamado de Cthulhu",
+    "autor": "H.P. Lovecraft",
+    "isbn": null,
+    "descricao": "A descoberta de anotações revela um culto antigo dedicado a uma entidade cósmica adormecida.",
+    "ano_publicacao": 1928,
+    "preco": "34.50",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 92,
+  "fields": {
+    "titulo": "Sapiens: Uma Breve História da Humanidade",
+    "autor": "Yuval Noah Harari",
+    "isbn": null,
+    "descricao": "Uma análise da evolução humana desde a Idade da Pedra até a era tecnológica moderna.",
+    "ano_publicacao": 2011,
+    "preco": "64.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 93,
+  "fields": {
+    "titulo": "O Poder do Hábito",
+    "autor": "Charles Duhigg",
+    "isbn": null,
+    "descricao": "Como os hábitos funcionam no cérebro e como podemos transformá-los na vida e nos negócios.",
+    "ano_publicacao": 2012,
+    "preco": "54.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 94,
+  "fields": {
+    "titulo": "Hábitos Atômicos",
+    "autor": "James Clear",
+    "isbn": null,
+    "descricao": "Um método prático baseado em pequenas mudanças diárias para construir bons hábitos.",
+    "ano_publicacao": 2018,
+    "preco": "56.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 95,
+  "fields": {
+    "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+    "autor": "Daniel Kahneman",
+    "isbn": null,
+    "descricao": "Uma exploração sobre os dois sistemas que governam a mente humana e nossas decisões.",
+    "ano_publicacao": 2011,
+    "preco": "69.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 96,
+  "fields": {
+    "titulo": "A Arte da Guerra",
+    "autor": "Sun Tzu",
+    "isbn": null,
+    "descricao": "Tratado militar chinês milenar sobre estratégia, tática e liderança aplicáveis a conflitos.",
+    "ano_publicacao": -500,
+    "preco": "22.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 97,
+  "fields": {
+    "titulo": "O Príncipe",
+    "autor": "Nicolau Maquiavel",
+    "isbn": null,
+    "descricao": "Um guia realista e pragmático sobre como conquistar e manter o poder político.",
+    "ano_publicacao": 1532,
+    "preco": "26.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 98,
+  "fields": {
+    "titulo": "Meditações",
+    "autor": "Marco Aurélio",
+    "isbn": null,
+    "descricao": "Reflexões pessoais do imperador romano sobre filosofia estoica, dever e autocontrole.",
+    "ano_publicacao": 180,
+    "preco": "29.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 99,
+  "fields": {
+    "titulo": "O Mundo de Sofia",
+    "autor": "Jostein Gaarder",
+    "isbn": null,
+    "descricao": "Uma adolescente recebe cartas misteriosas que a conduzem por toda a história da filosofia.",
+    "ano_publicacao": 1991,
+    "preco": "52.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 100,
+  "fields": {
+    "titulo": "Kafka à Beira-Mar",
+    "autor": "Haruki Murakami",
+    "isbn": null,
+    "descricao": "Duas narrativas surrealistas se cruzam envolvendo um jovem fugitivo e um idoso que fala com gatos.",
+    "ano_publicacao": 2002,
+    "preco": "62.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 101,
+  "fields": {
+    "titulo": "Norwegian Wood",
+    "autor": "Haruki Murakami",
+    "isbn": null,
+    "descricao": "Um universitário em Tóquio relembra seus amores e perdas na juventude dos anos 1960.",
+    "ano_publicacao": 1987,
+    "preco": "49.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 102,
+  "fields": {
+    "titulo": "A Casa dos Espíritos",
+    "autor": "Isabel Allende",
+    "isbn": null,
+    "descricao": "A trajetória política e sobrenatural de uma família chilena ao longo do século XX.",
+    "ano_publicacao": 1982,
+    "preco": "55.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 103,
+  "fields": {
+    "titulo": "Pedro Páramo",
+    "autor": "Juan Rulfo",
+    "isbn": null,
+    "descricao": "Um homem viaja a uma cidade fantasma para conhecer seu pai e encontra apenas vozes dos mortos.",
+    "ano_publicacao": 1955,
+    "preco": "38.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 104,
+  "fields": {
+    "titulo": "Ficções",
+    "autor": "Jorge Luis Borges",
+    "isbn": null,
+    "descricao": "Coletânea de contos labirínticos sobre bibliotecas infinitas, tempo e realidades paralelas.",
+    "ano_publicacao": 1944,
+    "preco": "43.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 105,
+  "fields": {
+    "titulo": "A Insustentável Leveza do Ser",
+    "autor": "Milan Kundera",
+    "isbn": null,
+    "descricao": "O amor, a infidelidade e o peso das escolhas durante a Primavera de Praga.",
+    "ano_publicacao": 1984,
+    "preco": "47.90",
+    "estoque": 5,
+    "criado_em": "2026-12-07T13:52:25.919Z",
+    "atualizado_em": "2026-12-07T13:52:25.920Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 106,
+  "fields": {
+    "titulo": "Coração de Tinta",
+    "autor": "Cornelia Funke",
+    "isbn": null,
+    "descricao": "Meggie descobre que seu pai tem o poder de trazer personagens dos livros à vida.",
+    "ano_publicacao": 2003,
+    "preco": "49.90",
+    "estoque": 2,
+    "criado_em": "2026-12-07T13:55:04.185Z",
+    "atualizado_em": "2026-12-07T13:55:04.185Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 107,
+  "fields": {
+    "titulo": "Sangue de Tinta",
+    "autor": "Cornelia Funke",
+    "isbn": null,
+    "descricao": "Meggie entra no mundo de Coração de Tinta e encontra os personagens que conhecia das páginas.",
+    "ano_publicacao": 2005,
+    "preco": "54.90",
+    "estoque": 2,
+    "criado_em": "2026-12-07T13:55:04.195Z",
+    "atualizado_em": "2026-12-07T13:55:04.195Z"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 108,
+  "fields": {
+    "titulo": "Morte de Tinta",
+    "autor": "Cornelia Funke",
+    "isbn": null,
+    "descricao": "No último volume da trilogia, personagens e criador enfrentam as consequências do poder da palavra.",
+    "ano_publicacao": 2007,
+    "preco": "59.90",
+    "estoque": 2,
+    "criado_em": "2026-12-07T13:55:04.203Z",
+    "atualizado_em": "2026-12-07T13:55:04.203Z"
+  }
+}
+]

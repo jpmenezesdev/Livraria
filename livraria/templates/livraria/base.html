@@ -1,0 +1,16 @@
+{% load static %}
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Livraria{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'livraria/style.css' %}">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="{% url 'livraria:lista' %}"><span class="brand-mark">L</span> Livraria</a>
+    <nav><a href="{% url 'livraria:lista' %}">Acervo</a>{% if user.is_authenticated %}<span class="welcome">Olá, {{ user.first_name|default:user.username }}</span>{% if perms.livraria.add_livro %}<a class="button button-small" href="{% url 'livraria:criar' %}">+ Novo livro</a><a href="{% url 'admin:index' %}">Administração</a>{% endif %}<form class="inline" method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="link-button" type="submit">Sair</button></form>{% else %}<a href="{% url 'login' %}">Entrar administrador</a>{% endif %}</nav>
+  </header>
+  <main class="container">{% if messages %}{% for message in messages %}<div class="notice">{{ message }}</div>{% endfor %}{% endif %}{% block content %}{% endblock %}</main>
+  <footer>Seu espaço para cuidar de cada história.</footer>
+</body>
+</html>

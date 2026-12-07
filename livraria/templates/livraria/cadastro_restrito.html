@@ -1,0 +1,3 @@
+{% extends "livraria/base.html" %}
+{% block title %}Cadastro restrito | Livraria{% endblock %}
+{% block content %}<div class="form-wrap"><section class="panel confirm"><p class="eyebrow">ACESSO RESTRITO</p><h1>Cadastro de usuários fechado</h1><p>O acervo pode ser consultado por qualquer pessoa. Contas de administração são criadas somente por um administrador da livraria.</p><a class="button" href="{% url 'livraria:lista' %}">Ver acervo</a></section></div>{% endblock %}

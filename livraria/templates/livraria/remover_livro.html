@@ -1,0 +1,3 @@
+{% extends "livraria/base.html" %}
+{% block title %}Remover livro | Livraria{% endblock %}
+{% block content %}<div class="form-wrap"><a class="back" href="{% url 'livraria:lista' %}">← Voltar ao acervo</a><section class="panel confirm"><p class="eyebrow">REMOVER DO CATÁLOGO</p><h1>Deseja remover este livro?</h1><p>“{{ livro.titulo }}”, de {{ livro.autor }}, será excluído do acervo.</p><form method="post">{% csrf_token %}<div class="form-actions"><a class="button button-light" href="{% url 'livraria:lista' %}">Manter livro</a><button class="button button-danger" type="submit">Remover livro</button></div></form></section></div>{% endblock %}
