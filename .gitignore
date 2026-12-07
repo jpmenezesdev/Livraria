@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local and deployment artifacts
+*.sqlite3
+.env.*
+!.env.example
+.vercel/
+staticfiles/
+.DS_Store
+Thumbs.db
